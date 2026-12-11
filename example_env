@@ -1,0 +1,10 @@
+# Example environment variables for datatown-mcp-server
+DATATOWN_API_URL=http://127.0.0.1:8000
+DATATOWN_API_TOKEN=
+DATATOWN_SESSION_ID=default
+MCP_TRANSPORT=stdio
+MCP_HOST=127.0.0.1
+MCP_PORT=3100
+MCP_AUTH_TOKEN=
+OTEL_SERVICE_NAME=datatown-mcp-server
+OTEL_EXPORTER_OTLP_ENDPOINT=

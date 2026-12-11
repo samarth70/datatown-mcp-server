@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "datatown-lab": {
+      "command": "node",
+      "args": [
+        "c:/Users/samar/OneDrive/Document/Projects/Data science gaming proj/mcp-server/dist/index.js"
+      ],
+      "env": {
+        "DATATOWN_API_URL": "http://127.0.0.1:8000"
+      }
+    }
+  }
+}
