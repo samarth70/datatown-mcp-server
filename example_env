@@ -1,10 +1,23 @@
 # Example environment variables for datatown-mcp-server
-DATATOWN_API_URL=http://127.0.0.1:8000
+# Copy to .env (never commit secrets) or pass via your MCP client config.
+
+# Target DataTown Lab backend URL (use the live Cloud Run demo or local http://127.0.0.1:8000)
+DATATOWN_API_URL=https://datatown-lab-br72amyrxa-uc.a.run.app
+
+# Optional Bearer token if your DataTown backend enforces API auth
 DATATOWN_API_TOKEN=
-DATATOWN_SESSION_ID=default
+
+# Isolates your dataset state, undo stack, and LangGraph HITL threads on the backend
+DATATOWN_SESSION_ID=my-mcp-session
+
+# Transport mode: stdio (default) or http (Streamable HTTP on /mcp + /healthz)
 MCP_TRANSPORT=stdio
 MCP_HOST=127.0.0.1
 MCP_PORT=3100
+
+# Optional Bearer token protecting POST/GET /mcp in Streamable HTTP mode
 MCP_AUTH_TOKEN=
+
+# OpenTelemetry distributed tracing (W3C traceparent is always propagated)
 OTEL_SERVICE_NAME=datatown-mcp-server
 OTEL_EXPORTER_OTLP_ENDPOINT=

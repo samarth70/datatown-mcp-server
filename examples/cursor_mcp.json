@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "datatown": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:samarth70/datatown-mcp-server"
+      ],
+      "env": {
+        "DATATOWN_API_URL": "https://datatown-lab-br72amyrxa-uc.a.run.app",
+        "DATATOWN_SESSION_ID": "cursor-workspace"
+      }
+    }
+  }
+}

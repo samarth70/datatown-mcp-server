@@ -1,13 +1,44 @@
 {
   "name": "datatown-mcp-server",
-  "version": "0.1.0",
-  "description": "Strict TypeScript MCP server exposing DataTown Lab's data profiling, cleaning, statistical testing, 3D comparison, and cloud/DB engineering tools over stdio and Streamable HTTP.",
+  "version": "0.3.0",
+  "description": "Strict TypeScript Model Context Protocol (MCP) server exposing DataTown Lab's data profiling, Smart Autopilot cleaning, hypothesis testing, 3D OLS regression, cloud/SQL connectors, and LangGraph HITL copilot over stdio and Streamable HTTP.",
+  "license": "MIT",
+  "author": "Samarth Agarwal <samagarwal082@gmail.com>",
+  "homepage": "https://datatown-lab-br72amyrxa-uc.a.run.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/samarth70/datatown-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samarth70/datatown-mcp-server/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "datatown",
+    "data-science",
+    "data-engineering",
+    "langgraph",
+    "opentelemetry",
+    "typescript",
+    "claude-desktop",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "type": "module",
   "main": "dist/index.js",
   "bin": {
     "datatown-mcp": "dist/index.js"
   },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
+    "prepare": "npm run build",
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
